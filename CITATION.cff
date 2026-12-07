@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Audit of Gaia DR4 Three-Dimensional Multi-Planet Architectures: Thiele-Innes Transposition, False Retrograde Orbits, and Dynamical Stability (AS-030)"
+message: "If you use these catalogs, dynamical stability verdicts, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-030/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-3d-multiplanet-audit"

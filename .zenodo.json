@@ -1,0 +1,32 @@
+{
+  "title": "Audit of Gaia DR4 Three-Dimensional Multi-Planet Architectures: Thiele-Innes Transposition, False Retrograde Orbits, and Dynamical Stability (AS-030)",
+  "upload_type": "dataset",
+  "description": "Open-data archive for Space Dealer Astronomy Study AS-030 (Slop Dealer Research Institute, Perth, WA, Australia). We audit all 165 solutions (88 dual-3D-orbit systems) in gaiadr4.rv_constrained_multiple_systems alongside all 546 rows of gaiadr4.rv_constrained_single_systems, 163 rows of gaiadr4.rv_combined_orbital_solutions, and 200 rows of gaiadr4.nss_multiple_orbits. We prove four catalog-level systematics: (1) an exclusive B <-> F Thiele-Innes matrix transpose and [0, pi) argument_periastron branch cut (0/176 > pi, binomial p = 1.04e-53; 43/43 unimodal orbits match swapped TI to 0.0011-0.0039) that flips one planet's node by 180 deg in half of coplanar pairs, creating 43/88 (48.9%) raw retrograde systems (19/29 = 65.5% high-precision) that collapse to median 46.13 deg (1/88 > 90 deg) upon node unflipping; (2) a 90 deg (pi/2) longitude_node bimodality trap affecting 59/88 (67.0%) dual-3D systems even up to 193 sigma SNR; (3) an exact linear-parameter column shift across all 104 Acceleration and Jerk rows plus a radian/degree unit error in arg_per_rv2 and pervasive astrometric wobble inflation (median 1.48x single, 2.13x multiple; m3 runaways to 5,060 M_Jup); and (4) 100-kyr three-body Newtonian N-body integrations showing 13/29 (44.8%) raw high-precision orbits suffer collision or ejection within 41 kyr (17/29 = 58.6% violent including Lidov-Kozai spikes e1 > 0.90), while isolating 14 clean 3D multi-planet architectures. Full paper: https://slopdealer.com/research/papers/as-030/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "exoplanets",
+    "multi-planet systems",
+    "astrometry",
+    "mutual inclination",
+    "Thiele-Innes",
+    "N-body stability",
+    "Lidov-Kozai",
+    "astronomy",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-030/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "study_id": "AS-030",
+  "title": "Audit of Gaia DR4 Three-Dimensional Multi-Planet Architectures: Thiele-Innes Transposition, False Retrograde Orbits, and Dynamical Stability",
+  "version": "1.0.0",
+  "generated_utc": "2026-12-07T14:46:00Z",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2311,
+      "sha256": "7f78eafa76b5d030c727571920773a1051481103ae6e61b8ee78aa48ed1726c5"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 647,
+      "sha256": "06281867c2ca3ae8f4b722225febdb87e0f597fbf84f9db764581589f8344daa"
+    },
+    {
+      "path": "figures/fig1_dr4_mutual_inclination_and_omega_clamp.png",
+      "bytes": 589891,
+      "sha256": "2f44b1749d9f595581986ebf799420d1e370b1cf14be53764acab0d292a7ed29"
+    },
+    {
+      "path": "figures/fig2_rebound_stability_raw_vs_unflipped.png",
+      "bytes": 868576,
+      "sha256": "1630c87c688d7745edc22fb1020e6e87fd0e06d2c81647bfcf14a842f5811e72"
+    },
+    {
+      "path": "figures/fig3_a0_rv_mass_inflation_and_clean_architectures.png",
+      "bytes": 779582,
+      "sha256": "f63451a6fbbcac674e87e3be78c54db3dd3120e9e4e8d7642be0307b28037955"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "bytes": 38093,
+      "sha256": "2cd31277b2d391dc49e898270b2ba3e4a83a4c321a6fa8b0d59c7374d93a09c9"
+    },
+    {
+      "path": "tables/as030_dual3d_88_audit.csv",
+      "bytes": 38133,
+      "sha256": "7b8ed37911c44dfe64c122cc758950e9fe9836cb03791e8a05295bb49a3f197f"
+    },
+    {
+      "path": "tables/as030_high_precision_29_rebound.csv",
+      "bytes": 10844,
+      "sha256": "6918a5adb2627699635e1507c4a365c93df13f2766bb2de78304928e68e962e7"
+    },
+    {
+      "path": "tables/as030_single_vs_multiple_comparison.csv",
+      "bytes": 1793,
+      "sha256": "a61598a01644286ed705a89ecf05869e6e5b433b377b93c4b856df9815749f6b"
+    },
+    {
+      "path": "verify_as030.py",
+      "bytes": 11917,
+      "sha256": "6b7da19819494936fd8bbabefe3c54348e6c03d83839184433a5cba5fe71ca15"
+    }
+  ]
+}

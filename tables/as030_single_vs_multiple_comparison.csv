@@ -1,0 +1,11 @@
+cohort,gaia_table,n_orbits,w_gt_pi_n,w_gt_pi_pct,O_gt_pi_n,O_gt_pi_pct,O_err_60_120_n,O_err_60_120_pct,O_err_ge_45_n,O_err_ge_45_pct,O_err_med_deg,w_err_med_deg,n_unimodal_ti,ti_norm_match_pct,ti_norm_med_resid,ti_swap_match_pct,ti_swap_med_resid,ti_colshift_match_pct,a_sini_over_a0rv_med,a_ratio_gt2_pct,a_ratio_gt5_pct,a_ratio_max,max_companion_mass_mjup
+RVCS_ExtRv_1K,rv_constrained_single_systems,475,240,50.53,0,0.0,22,4.63,24,5.05,2.0,44.57,121,98.35,0.00196,4.13,0.67532,,1.412,39.79,17.47,153.66,7997.05
+RVCS_Acceleration_1K,rv_constrained_single_systems,58,21,36.21,0,0.0,2,3.45,4,6.9,4.28,14.19,31,0.0,2.00519,0.0,1.77186,87.1,3.809,55.17,39.66,109.01,646.26
+RVCS_Jerk_1K,rv_constrained_single_systems,13,7,53.85,0,0.0,0,0.0,0,0.0,1.06,0.41,12,0.0,1.84861,0.0,1.812,100.0,3.736,69.23,38.46,564.66,1884.29
+RVCM_ExtRv_1K,rv_constrained_multiple_systems,44,19,43.18,0,0.0,0,0.0,0,0.0,2.12,30.3,12,100.0,0.00035,16.67,0.68783,,1.973,50.0,11.36,13.57,115.06
+RVCM_Acceleration_1K,rv_constrained_multiple_systems,17,9,52.94,0,0.0,0,0.0,0,0.0,3.38,16.86,7,0.0,1.70605,0.0,1.98088,71.43,2.977,58.82,29.41,37.67,39.19
+RVCM_Jerk_1K,rv_constrained_multiple_systems,16,6,37.5,0,0.0,0,0.0,0,0.0,0.43,0.37,15,0.0,2.97286,0.0,2.85081,100.0,7.599,75.0,62.5,63.66,24.62
+RVCM_Multiple_Orbit1,rv_constrained_multiple_systems,88,0,0.0,35,39.77,41,46.59,41,46.59,10.81,29.06,25,12.0,0.80364,100.0,0.00111,,2.135,54.55,21.59,17.53,113.77
+RVCM_Multiple_Orbit2,rv_constrained_multiple_systems,88,0,0.0,45,51.14,44,50.0,48,54.55,84.65,54.06,18,5.56,0.7017,100.0,0.00388,,,,,,5060.18
+RV_COMBINED_Orbit1_Ref,rv_combined_orbital_solutions,163,86,52.76,55,33.74,30,18.4,67,41.1,25.92,20.86,32,,,,,,,,,,
+RV_COMBINED_Orbit2_Ref,rv_combined_orbital_solutions,11,3,27.27,3,27.27,1,9.09,2,18.18,3.86,8.53,7,,,,,,,,,,
