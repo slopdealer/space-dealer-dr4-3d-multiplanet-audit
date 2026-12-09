@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2310,
-      "sha256": "203db8f752201fddb74d93a0f9db12290dd7d66a2c70674a5aa8f5b656e1de74"
+      "bytes": 2063,
+      "sha256": "570f04adc634b6acc892ca38bb1c9499b10d2d9f06748e2fd203a9eb331fadcf"
     },
     {
       "path": "CITATION.cff",
       "bytes": 646,
-      "sha256": "17371869dbd0519088168ee64f7cc108bcf76a00f460294ce27366b17a60a994"
+      "sha256": "2df014e3045e1209f73c278c3ea1005e66eb8853ccdc546f94d8331f081230dc"
     },
     {
       "path": "figures/fig1_dr4_mutual_inclination_and_omega_clamp.png",

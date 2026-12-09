@@ -1,7 +1,7 @@
 {
   "title": "Audit of Gaia DR4 Three-Dimensional Multi-Planet Orbits: A Periastron and Node Column Swap, a 90-Degree Node Ambiguity, and Stability Tests (AS-030)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-030 (Slop Dealer Research Institute, Perth, WA, Australia). We audit all 165 solutions (88 dual-3D-orbit systems) in gaiadr4.rv_constrained_multiple_systems alongside all 546 rows of gaiadr4.rv_constrained_single_systems, 163 rows of gaiadr4.rv_combined_orbital_solutions, and 200 rows of gaiadr4.nss_multiple_orbits. We prove four catalog-level systematics: (1) an exclusive B <-> F Thiele-Innes matrix transpose and [0, pi) argument_periastron branch cut (0/176 > pi, binomial p = 1.04e-53; 43/43 unimodal orbits match swapped TI to 0.0011-0.0039) that flips one planet's node by 180 deg in half of coplanar pairs, creating 43/88 (48.9%) raw retrograde systems (19/29 = 65.5% high-precision) that collapse to median 46.13 deg (1/88 > 90 deg) upon node unflipping; (2) a 90 deg (pi/2) longitude_node bimodality trap affecting 59/88 (67.0%) dual-3D systems even up to 193 sigma SNR; (3) an exact linear-parameter column shift across all 104 Acceleration and Jerk rows plus a radian/degree unit error in arg_per_rv2 and pervasive astrometric wobble inflation (median 1.48x single, 2.13x multiple; m3 runaways to 5,060 M_Jup); and (4) 100-kyr three-body Newtonian N-body integrations showing 13/29 (44.8%) raw high-precision orbits suffer collision or ejection within 41 kyr (17/29 = 58.6% violent including Lidov-Kozai spikes e1 > 0.90), while isolating 14 clean 3D multi-planet architectures. Full paper: https://slopdealer.com/research/papers/as-030/",
+  "description": "Audits all 165 rows (88 two-orbit systems) of the Gaia DR4 rv_constrained_multiple_systems table with 546 single-planet and 163 combined RV solutions, and runs 100-kyr three-body integrations on 29 high-precision systems. Inside OrbitalAlternativeMultipleExtRvConstrained the argument_periastron and longitude_node columns are swapped (with the matching Thiele-Innes B and F swap), and 59/88 systems sit in a 90-degree node trap; the Acceleration and Jerk solutions also show a column shift in all 104 rows, arg_per_rv2 is in degrees where radians are expected, and astrometric wobbles are inflated by a median 2.13x. The raw median mutual inclination is 85.6 degrees with 43/88 retrograde; taking the smaller node branch per system lowers this to 46.1 degrees, below the 63 degrees that operator gives on isotropic orbits, but a fixed flip leaves 38/88 retrograde. As published, 17/29 systems are destroyed or reach extreme eccentricity within 100 kyr, and 16/29 with unflipped orbits, so the instability follows inflated astrometric masses rather than the node flip. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-030/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -28,5 +28,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
