@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Audit of Gaia DR4 Three-Dimensional Multi-Planet Architectures: Thiele-Innes Transposition, False Retrograde Orbits, and Dynamical Stability (AS-030)"
+title: "Audit of Gaia DR4 Three-Dimensional Multi-Planet Orbits: A Periastron and Node Column Swap, a 90-Degree Node Ambiguity, and Stability Tests (AS-030)"
 message: "If you use these catalogs, dynamical stability verdicts, or verification scripts, please cite this study."
 type: dataset
 authors:

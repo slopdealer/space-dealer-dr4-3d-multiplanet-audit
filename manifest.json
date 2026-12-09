@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2311,
-      "sha256": "7f78eafa76b5d030c727571920773a1051481103ae6e61b8ee78aa48ed1726c5"
+      "bytes": 2310,
+      "sha256": "203db8f752201fddb74d93a0f9db12290dd7d66a2c70674a5aa8f5b656e1de74"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 647,
-      "sha256": "06281867c2ca3ae8f4b722225febdb87e0f597fbf84f9db764581589f8344daa"
+      "bytes": 646,
+      "sha256": "17371869dbd0519088168ee64f7cc108bcf76a00f460294ce27366b17a60a994"
     },
     {
       "path": "figures/fig1_dr4_mutual_inclination_and_omega_clamp.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 38093,
-      "sha256": "2cd31277b2d391dc49e898270b2ba3e4a83a4c321a6fa8b0d59c7374d93a09c9"
+      "bytes": 38739,
+      "sha256": "3dcd28af6db9f4205d1b334ce9e634cb5cfba160216034befb3765ea27eb9260"
     },
     {
       "path": "tables/as030_dual3d_88_audit.csv",
