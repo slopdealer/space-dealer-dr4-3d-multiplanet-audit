@@ -3,8 +3,7 @@ title: "Audit of Gaia DR4 Three-Dimensional Multi-Planet Orbits: A Periastron an
 message: "If you use these catalogs, dynamical stability verdicts, or verification scripts, please cite this study."
 type: dataset
 authors:
-  - family-names: Russell
-    given-names: Sean
+  - name: "Space Dealer"
     affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
 date-released: 2026-12-09
 version: 1.1.0

@@ -146,4 +146,4 @@ This work uses data from the European Space Agency (ESA) mission Gaia (`https://
 
 ## Changelog
 
-- **v1.0.0 (2026-12-07):** Initial publication of Space Dealer Study AS-030 (Sean Russell, Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia), archiving the complete 88-system Gaia DR4 dual-3D audit, 546-vs-165 cohort forensics, 100-kyr 3-body N-body stability catalog for all 29 high-precision systems, 3 publication figures, and 16-check verification suite.
+- **v1.0.0 (2026-12-07):** Initial publication of Space Dealer Study AS-030 (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia), archiving the complete 88-system Gaia DR4 dual-3D audit, 546-vs-165 cohort forensics, 100-kyr 3-body N-body stability catalog for all 29 high-precision systems, 3 publication figures, and 16-check verification suite.

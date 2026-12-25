@@ -211,7 +211,7 @@ def main() -> int:
     ok_meta = (
         "AS-030" in zj.get("title", "")
         and zj.get("license") == "MIT"
-        and "Russell, Sean" in json.dumps(zj.get("creators", []))
+        and "Space Dealer" in json.dumps(zj.get("creators", []))
         and "AS-030" in cff
         and len(crlf_files) == 0
     )

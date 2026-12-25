@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2063,
-      "sha256": "570f04adc634b6acc892ca38bb1c9499b10d2d9f06748e2fd203a9eb331fadcf"
+      "bytes": 2062,
+      "sha256": "a551eb9dc014f3e46c918c6ea2fbd82e7e8acce6b031da43a3190a1f90f29c54"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 646,
-      "sha256": "2df014e3045e1209f73c278c3ea1005e66eb8853ccdc546f94d8331f081230dc"
+      "bytes": 623,
+      "sha256": "af35a3bf1c318ed18c14d548f0c571db47b7da92cbf10917b7c73730f8c09c88"
     },
     {
       "path": "figures/fig1_dr4_mutual_inclination_and_omega_clamp.png",
@@ -31,13 +31,13 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1138,
-      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+      "bytes": 1124,
+      "sha256": "93c1b643db4249137595eaad91e9b889a0ecd1da0d2f27a8444bc0e15564276e"
     },
     {
       "path": "README.md",
-      "bytes": 38739,
-      "sha256": "3dcd28af6db9f4205d1b334ce9e634cb5cfba160216034befb3765ea27eb9260"
+      "bytes": 38725,
+      "sha256": "b51c365b8e1c1e59ae34bf3ba7df9217b4e081b00f9b71083abb2436a1ad5942"
     },
     {
       "path": "tables/as030_dual3d_88_audit.csv",
@@ -56,8 +56,8 @@
     },
     {
       "path": "verify_as030.py",
-      "bytes": 11917,
-      "sha256": "6b7da19819494936fd8bbabefe3c54348e6c03d83839184433a5cba5fe71ca15"
+      "bytes": 11916,
+      "sha256": "8e7714667973e2d3239330999053fc4ac6362627b0a115927443c2f9c0dbab8d"
     }
   ]
 }

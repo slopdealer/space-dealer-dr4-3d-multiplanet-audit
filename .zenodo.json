@@ -4,7 +4,7 @@
   "description": "Audits all 165 rows (88 two-orbit systems) of the Gaia DR4 rv_constrained_multiple_systems table with 546 single-planet and 163 combined RV solutions, and runs 100-kyr three-body integrations on 29 high-precision systems. Inside OrbitalAlternativeMultipleExtRvConstrained the argument_periastron and longitude_node columns are swapped (with the matching Thiele-Innes B and F swap), and 59/88 systems sit in a 90-degree node trap; the Acceleration and Jerk solutions also show a column shift in all 104 rows, arg_per_rv2 is in degrees where radians are expected, and astrometric wobbles are inflated by a median 2.13x. The raw median mutual inclination is 85.6 degrees with 43/88 retrograde; taking the smaller node branch per system lowers this to 46.1 degrees, below the 63 degrees that operator gives on isotropic orbits, but a fixed flip leaves 38/88 retrograde. As published, 17/29 systems are destroyed or reach extreme eccentricity within 100 kyr, and 16/29 with unflipped orbits, so the instability follows inflated astrometric masses rather than the node flip. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-030/",
   "creators": [
     {
-      "name": "Russell, Sean",
+      "name": "Space Dealer",
       "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
     }
   ],
